@@ -1,8 +1,8 @@
-Holdem TV 1.0.1: smoother table and fixes
+Holdem TV 1.0.2: play on your own
 
-- The dealer now clears the table between hands: cards, chips and the board fade away before the next deal, and the winner's chips count up as the pot lands.
-- Shown-down cards grow smoothly, Blackjack labels wait until the cards land, and Shithead cards fly from the player who plays them, with everyone's hand fanned beside them.
-- New dealer's pad by the pack, a gold winner's spotlight with confetti on the results, a softer opening, and messages that no longer cover the top seats.
-- Fixes: all-in cards showing at the wrong moment, reactions interrupting the table, and smaller tidy-ups on the phone page.
+- Every game can be played alone: join with one phone and the computer fills the other seats (Blackjack is you against the dealer, with computer players only if you want them).
+- The home screen now says so, and each game shows 1 player as the smallest table.
+- The setup screen counts the computer players correctly for every game.
+- In War, the winner's line now leaves with the cards as they're gathered up.
 
 Pretend chips only. No adverts, no account, no tracking.
