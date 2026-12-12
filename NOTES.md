@@ -1,6 +1,9 @@
-Holdem TV 1.0.4: lounge music and a fix
+Holdem TV 1.0.5: Sit out and I'm back
 
-- The casino background is now quiet lounge music: electric piano, double bass and soft brushes, with the odd stack of chips across the room. The old hiss is gone. Settings calls it "Background music".
-- When a player folds, their "Fold" label is no longer cut off.
+- Sit out button at the top of the phone in Hold'em and Blackjack, with a big I'm back button while you're away. The TV shows Away on your seat.
+- Hold'em: while you sit out you're still dealt in, your blinds are paid when they come round, and you check or fold at once, so nobody waits for you.
+- Cash games have a new Sitting out setting: Still pays the blinds (the normal home-game way), or Owes blinds (casino way), where you're dealt out and post the big blind, plus the small blind if it went past you, when you come back.
+- A locked phone sits you out instead of the computer playing your chips, and unlocking puts you straight back.
+- Blackjack: no bet while you sit out.
 
-Pretend chips only. No adverts, no account, no tracking.
+No new permissions. Pretend chips only. No adverts, no account, no tracking.
