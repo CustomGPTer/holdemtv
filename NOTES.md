@@ -1,9 +1,7 @@
-Holdem TV 1.0.5: Sit out and I'm back
+Holdem TV 1.0.6: sharper computer players
 
-- Sit out button at the top of the phone in Hold'em and Blackjack, with a big I'm back button while you're away. The TV shows Away on your seat.
-- Hold'em: while you sit out you're still dealt in, your blinds are paid when they come round, and you check or fold at once, so nobody waits for you.
-- Cash games have a new Sitting out setting: Still pays the blinds (the normal home-game way), or Owes blinds (casino way), where you're dealt out and post the big blind, plus the small blind if it went past you, when you come back.
-- A locked phone sits you out instead of the computer playing your chips, and unlocking puts you straight back.
-- Blackjack: no bet while you sit out.
+- Hold'em: the computer players now raise their good hands before the flop instead of mostly just calling.
+- Hold'em: they no longer go all in by accident when a pot-sized raise is more than they have left.
+- Players who are out are now grey and faint, and players who have folded or are sitting the hand out are greyed, so you can see at a glance who is still playing. Same in War, Shithead, Gin and Blackjack.
 
 No new permissions. Pretend chips only. No adverts, no account, no tracking.
