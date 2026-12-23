@@ -1,9 +1,7 @@
-Holdem TV 1.0.8: the app now tells you when an update is ready, plus game and save fixes.
+Holdem TV 1.0.9: the update box now asks again each time the app is reopened.
 
-- When a new version is out on torusapps.com, a box comes up by itself on Home with Update now and Later.
+- When a new version is out on torusapps.com, a box comes up on Home with Update now and Later, never during a game.
 - Update now downloads the new version from torusapps.com, checks it is genuine and installs it. Your players, chips and saved games stay.
-- Later asks again the next time Holdem TV is opened. The box never appears during a game.
-- Holdem TV now looks for updates each time it is opened (at most once an hour).
-- Includes the 1.0.7 fixes: separate saves for Hold'em, Gin Rummy and Blackjack, a choice of save when there is more than one, and many game and table layout fixes.
+- Later now asks again every time Holdem TV is reopened, including when it was left running in the background.
 
 Installs over the earlier version and keeps everything.
