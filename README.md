@@ -31,7 +31,7 @@ Holdem TV turns your Android TV into a round casino table. Everyone joins by sca
 - **Nothing to install:** It opens in the phone's browser, on Android and iPhone. Hold the cards to peek, so nobody looks over your shoulder.
 - **Big, simple buttons:** Fold, check, call and a raise slider with half pot, pot and all in. Tick 'check or fold' early and the phone buzzes when it's your turn.
 - **Reactions:** Send a thumbs up or 'Nice hand!' and it pops up on the TV for everyone to see.
-- **Back where you were:** Press Sit out for a break and I'm back when you return. A locked phone sits you out by itself and puts you back when you unlock it, in the same seat.
+- **Back where you were:** Press Sit out for a break and I'm back when you return. A locked phone sits you out by itself and puts you back in the same seat when you unlock it, and the table keeps the same code from one visit to the next.
 
 ### Nights to remember
 
