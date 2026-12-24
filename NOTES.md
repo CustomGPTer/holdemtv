@@ -1,8 +1,10 @@
-Holdem TV 1.0.15
+Holdem TV 1.0.16: steadier phones, and games that wait for you.
 
-- If you leave the TV's Install screen without choosing, the update is offered again within seconds. Before, the app stayed on "Installing" and no game would start.
-- The join code appears by itself when the TV's Wi-Fi comes back, and follows it if the TV's address changes.
-- iPhones keep their screen on at the table too. Other phones already did.
-- The Buzz switch only shows on phones that can vibrate.
+- **Lost phones are noticed quickly.** If a phone drops off the Wi-Fi, it knows within about eight seconds, and it keeps trying until it's back in its seat.
+- **Nothing is lost behind the TV's own boxes.** If voice search or the power menu comes up over a game, the hand waits until you carry on.
 
-Android TV, Google TV or Fire TV with Android 8 or later. Installs over earlier versions and keeps your players, chips and saved games. No adverts, nothing to buy and no account.
+Everything saved on the TV stays when you update.
+
+Android TV, Google TV or Fire TV, Android 8 or later. Free, with no adverts and no tracking.
+
+Details and downloads: https://torusapps.com/holdemtv/
