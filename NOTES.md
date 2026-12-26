@@ -1,7 +1,8 @@
-Holdem TV 1.0.16: steadier phones, and games that wait for you.
+Holdem TV 1.0.17: put right for people joining on an older phone.
 
-- **Lost phones are noticed quickly.** If a phone drops off the Wi-Fi, it knows within about eight seconds, and it keeps trying until it's back in its seat.
-- **Nothing is lost behind the TV's own boxes.** If voice search or the power menu comes up over a game, the hand waits until you carry on.
+- On phones with an older browser, your own cards are full size again. They could be too small to see.
+
+It affected iPhones that stop at iOS 15, such as the 6s and 7, and Android browsers from before late 2022. Nothing changes on newer phones or on the TV.
 
 Everything saved on the TV stays when you update.
 
